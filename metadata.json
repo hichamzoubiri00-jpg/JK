@@ -1,0 +1,8 @@
+{
+  "name": "VisionFlow IPTV Premium",
+  "description": "A high-end, professional IPTV platform interface featuring real-time channel previews, subscription management, and an immersive user experience.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
